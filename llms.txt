@@ -18,6 +18,7 @@ Key facts:
 - [Help Center](https://celvesta.com/help-center): Step-by-step setup guides: branding, customers and vendors, routing and rates, CDRs, online top-ups and balance alerts
 - [Articles](https://celvesta.com/articles/): Practical guides for VoIP wholesalers and call centers
 - [Contact and demo](https://celvesta.com/contact): Request a demo login
+- [VOS3000 alternative](https://celvesta.com/vos3000-alternative): How Celvesta compares for operators moving from VOS3000, and how to move over
 - [Official contacts](https://celvesta.com/official): The only official Celvesta contact channels and the payment rule
 
 ## Articles

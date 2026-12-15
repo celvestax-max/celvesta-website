@@ -391,3 +391,19 @@ main>article.art{background:radial-gradient(ellipse 60% 600px at 95% 0%,rgba(200
 .monitor figcaption{width:fit-content;max-width:100%;margin:24px auto 0;padding:6px 14px;border-radius:999px;background:rgba(26,16,9,.72);border:1px solid rgba(255,255,255,.12);text-align:center;font:500 .8rem var(--mono);color:#E3D3BC}
 @media(min-width:921px){.hero-grid{grid-template-columns:.85fr 1.25fr;gap:44px}}
 @media(max-width:920px){.mon-body{transform:none}.mon-neck{position:relative;z-index:2;width:19%;height:78px;margin:0 auto;background:linear-gradient(180deg,#5E6066 0%,#8F9298 18%,#C9CBD0 55%,#E1E2E5 100%);clip-path:polygon(3% 0,97% 0,100% 100%,0 100%);box-shadow:inset 2px 0 0 rgba(255,255,255,.3)}.mon-base{position:relative;z-index:1;width:44%;height:26px;margin:-12px auto 0;background:linear-gradient(180deg,#B5B8BD 0%,#E4E5E8 45%,#F3F4F5 78%,#9A9DA3 80%,#7D8086 100%);clip-path:polygon(7% 0,93% 0,100% 80%,99% 100%,1% 100%,0 80%)}.mon-shadow{width:58%;height:22px;margin:-12px auto 0;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.6),transparent)}}
+
+/* home: "easier than VOS" section */
+.ez{background:linear-gradient(180deg,var(--bg),color-mix(in srgb,var(--surface) 70%,#fff))}
+.ez .pay-grid{grid-template-columns:1fr}
+.ez .pay-lead{max-width:46em}
+.ez .pay-pts{grid-template-columns:repeat(4,1fr)}
+@media(max-width:1100px){.ez .pay-pts{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.ez .pay-pts{grid-template-columns:1fr}}
+.ez-row{display:flex;justify-content:space-between;align-items:baseline;padding:11px 14px;border-radius:8px;border:1px solid rgba(255,248,236,.18);margin-bottom:8px;font-size:.95rem}
+.ez-row span{color:#E9DCC8}
+.ez-row b{font:600 1.05rem var(--mono);color:#FFF8EC}
+.ez-warn{margin:16px 0 4px;padding:12px 14px;border-radius:8px;border:1px solid #E2B25A;background:rgba(226,178,90,.12);font-size:.92rem;line-height:1.45;color:#F3E6D2}
+.ez-warn b{display:block;font:600 .78rem var(--head);text-transform:uppercase;letter-spacing:.06em;color:#E2B25A;margin-bottom:4px}
+.ez-warn .mono{font-family:var(--mono)}
+.ez-links{margin-top:28px;display:flex;flex-wrap:wrap;gap:14px 28px;font-weight:600}
+@media(max-width:920px){.ez .pay-grid{grid-template-columns:1fr}}

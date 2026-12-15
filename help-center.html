@@ -25,15 +25,16 @@
 <div class="hero hc-hero"><div class="wrap hc">
 <span class="eyebrow">Softswitch setup guides</span>
 <h1>Help Center</h1>
-<p class="lead">Step-by-step guides for running your Celvesta hosted switch: logging in, connecting customers and vendors, setting up routes and rates, and reading your call reports.</p>
+<p class="lead">Step-by-step guides for running your Celvesta hosted switch from the console: setting up vendors and customers, rates and prices, monitoring calls and reading your reports.</p>
 </div></div>
 
 <nav class="hc-bar" aria-label="Help Center sections"><div class="wrap hc">
 <a href="#start">Getting started</a>
-<a href="#traffic">Connecting traffic</a>
-<a href="#routing">Routing &amp; rates</a>
-<a href="#reports">Reports &amp; CDRs</a>
-<a href="#payments">Payments &amp; alerts</a>
+<a href="#vendors">Vendors</a>
+<a href="#customers">Customers</a>
+<a href="#reports">Monitoring</a>
+<a href="#payments">Payments</a>
+<a href="#advanced">Advanced settings</a>
 <a href="#glossary">Glossary</a>
 </div></nav>
 
@@ -41,35 +42,43 @@
 <section class="hc-sec" id="start"><div class="wrap hc">
 <span class="eyebrow">Part 1</span>
 <h2>Getting started</h2>
-<p class="hc-lead">Your Celvesta switch comes with two web panels. You manage everything in the Admin panel. Your own customers use the Customer portal to check their balance and calls.</p>
+<p class="hc-lead">Your Celvesta switch has three parts. The <b>console</b> is your main screen, where you run your daily business. <b>Advanced settings</b> holds the full switch admin for less common settings. Your own customers use the <b>Customer portal</b>.</p>
 
 <div class="hc-cards">
-<div class="hc-card"><h3>Admin panel</h3><p>For you, the switch owner. Set up customers, vendors, gateways, routes, rates and payments, and see all traffic.</p></div>
-<div class="hc-card"><h3>Customer portal</h3><p>For your customers. They see their own balance, call records, active calls and statistics. They cannot change your settings.</p></div>
+<div class="hc-card"><h3>Console</h3><p>Your main screen. Add vendors and customers, upload rates and prices, open customers for calls, watch live and failed calls, read CDR reports, and manage payments and alerts.</p></div>
+<div class="hc-card"><h3>Advanced settings</h3><p>The full switch admin, one click away in the console menu. It opens in a new tab and has its own login. Use it for the settings listed in <a href="#advanced">Part 6</a>.</p></div>
+<div class="hc-card"><h3>Customer portal</h3><p>For your customers. They see their own balance, call records and statistics, and top up online. They cannot change your settings.</p></div>
 </div>
 
 <ol class="hc-steps">
 <li>
-<h3>Log in to the Admin panel</h3>
-<p>Open the Admin panel address from your Celvesta welcome email and sign in with the username and password we sent you.</p>
+<h3>Sign in to the console</h3>
+<p>Open your admin address from your Celvesta welcome email. The console sign-in page opens. Sign in with the console username and password we sent you.</p>
 </li>
 <li>
 <h3>Change your password</h3>
-<p>Go to <span class="hc-path">System → Admin Users</span>, open your user, click <b>Edit</b>, set a new password and save. Use a long password that you don't use anywhere else.</p>
-<p>If other staff need access, create a separate user for each person here instead of sharing one login.</p>
+<p>At the bottom of the side menu, click <b>Change my password</b>. Use a long password that you don't use anywhere else.</p>
+<p>If other staff need access, add a separate user for each person under <span class="hc-path">Settings → Users</span> instead of sharing one login. Only the owner can add users. Each new user gets a temporary password, shown once, and chooses their own at first sign-in.</p>
 </li>
 <li>
 <h3>Add your logo and company name</h3>
-<p>Go to <span class="hc-path">System → Branding</span>. Your logo and company name appear on the Admin panel login page and on the Customer portal login page your customers see.</p>
+<p>Go to <span class="hc-path">Settings → Branding</span>, enter your company name, choose your logo and click <b>Save</b>.</p>
 <div class="hc-tbl"><table class="hc-fields">
-<tr><th>Company name</th><td>Your company name, up to 80 characters. Shown next to the logo on both login pages.</td></tr>
-<tr><th>Logo</th><td>PNG, JPG or WebP, up to 2 MB. Best: an <b>800 × 200 px PNG with a transparent background</b>, cropped tight with no empty border. Wide logos look biggest.</td></tr>
+<tr><th>Company name</th><td>Your company name, shown in the console.</td></tr>
+<tr><th>New logo</th><td>PNG or JPG, up to 500 KB. A wide logo with a transparent background looks best.</td></tr>
 </table></div>
-<p>Click <b>Save branding</b>. The <b>Current logo</b> panel shows a preview on the same dark background as the login pages. To go back to the default, click <b>Remove logo</b>. The login pages also show a small &ldquo;Powered by Celvesta&rdquo; note.</p>
+<p>Your logo also appears on the customer portal and Advanced settings sign-in pages. To show your company name on those two pages as well, also set it in Advanced settings (see <a href="#advanced">Part 6</a>).</p>
 </li>
 <li>
-<h3>Look at the Dashboard</h3>
-<p>The Dashboard is the first page after login. It shows your current traffic and recent activity, so you can check at a glance that calls are flowing.</p>
+<h3>Read the Dashboard</h3>
+<p>The <b>Dashboard</b> is the first page after sign-in. Choose <b>Today</b>, <b>7 days</b> or <b>30 days</b> to see:</p>
+<ul class="hc-list">
+<li><b>Minutes, revenue, cost and margin</b> for the period</li>
+<li><b>Live calls</b> right now, and calls per second (CPS)</li>
+<li><b>Call quality</b>: ASR and ACD</li>
+<li><b>Minutes per day</b>, as a chart</li>
+<li><b>Needs attention</b>: customers below their low-balance level, vendors that are not used for calls, and vendors whose answer rate dropped</li>
+</ul>
 </li>
 <li>
 <h3>Know your plan limits</h3>
@@ -79,156 +88,151 @@
 <tr><th>Business</th><td>Up to 500 CC · 50 CPS</td></tr>
 <tr><th>Carrier</th><td>1,000 CC · 100 CPS. Add 500-call blocks (+25 CPS each) up to 2,000 calls</td></tr>
 </table></div>
-<p>When traffic goes above your plan limit, the extra calls are rejected. If you are close to the limit often, <a href="/contact">contact Celvesta</a> to move to a bigger plan. See all <a href="/plans">plans and prices</a>.</p>
-</li>
-<li>
-<h3>Give a customer portal access</h3>
-<p>Go to <span class="hc-path">System → Customer Portal Logins</span> and click <b>New</b>.</p>
-<div class="hc-tbl"><table class="hc-fields">
-<tr><th>Customer</th><td>The customer this login belongs to.</td></tr>
-<tr><th>Accounts</th><td>Which of their accounts they can see. Leave empty to show all of their accounts.</td></tr>
-<tr><th>Login / Password</th><td>What the customer types on the portal login page.</td></tr>
-<tr><th>Allowed IPs</th><td>Optional. Only these IP addresses can log in. Separate several with commas.</td></tr>
-</table></div>
-<p>Send the customer the portal address together with their login. You need to create the customer first (see <a href="#traffic">Part 2</a>).</p>
+<p>When traffic goes above your plan limit, the extra calls are rejected. If you are close to the limit often, contact Celvesta to move to a bigger plan. See <a href="/plans">all plans and prices</a>.</p>
 </li>
 </ol>
+
+<div class="hc-note"><strong>How a call is routed.</strong> Your customer puts a <b>routing prefix</b> in front of every number they send, for example <code>888</code> + <code>12025550123</code> for a USA number. The routing prefix tells your switch which vendor route to use and which price to charge. If the vendor needs its own tech prefix, the routing prefix's <b>Rewrite to</b> swaps it in: with Rewrite to <code>999005</code>, the vendor receives <code>999005</code> + <code>12025550123</code>. If you have used VOS3000, this is the same as a tech prefix.</div>
 </div></section>
 
-<!-- PART 2: CONNECTING TRAFFIC -->
-<section class="hc-sec" id="traffic"><div class="wrap hc">
+<!-- PART 2: VENDORS -->
+<section class="hc-sec" id="vendors"><div class="wrap hc"><span id="traffic"></span>
 <span class="eyebrow">Part 2</span>
-<h2>Connecting traffic</h2>
-<p class="hc-lead">Every call comes in from a customer, passes through your switch and goes out to a vendor. Before you can route calls, you create both sides: the company, its billing account, and its SIP gateway. Do these steps in order.</p>
+<h2>Set up a vendor</h2>
+<p class="hc-lead">A vendor is a carrier you send calls to. You add the vendor, give it one or more routing prefixes, and upload its rates. Do these steps in order.</p>
 
-<div class="hc-flow" role="img" aria-label="Call flow: customer gateway to your Celvesta switch to vendor gateway">
-<span class="box">Customer gateway</span><span class="arr" aria-hidden="true">→</span>
+<div class="hc-flow" role="img" aria-label="Call flow: customer to your Celvesta switch to vendor">
+<span class="box">Customer</span><span class="arr" aria-hidden="true">→</span>
 <span class="box mid">Your Celvesta switch</span><span class="arr" aria-hidden="true">→</span>
-<span class="box">Vendor gateway</span>
+<span class="box">Vendor</span>
 </div>
 
 <ol class="hc-steps">
 <li>
-<h3>Create the companies</h3>
-<p>Go to <span class="hc-path">Billing → Contractors</span> and click <b>New</b>. Create one contractor for each company you work with.</p>
+<h3>Add the vendor</h3>
+<p>Go to <span class="hc-path">Vendors → Vendor list</span> and click <b>Add a vendor</b>.</p>
+<div class="hc-tbl"><table class="hc-fields">
+<tr><th>Vendor name</th><td>The carrier's name.</td></tr>
+<tr><th>Currency</th><td>Fixed once the vendor is created.</td></tr>
+<tr><th>How you pay this vendor</th><td><b>Prepaid</b>: record each payment on the vendor's page; the vendor is used while paid money is left. <b>Postpaid</b>: the vendor is used until its traffic reaches the credit limit.</td></tr>
+<tr><th>Credit limit</th><td>Postpaid only, above 0.</td></tr>
+<tr><th>Host / Port / Transport</th><td>The vendor's SIP IP address or hostname, port and transport, as given by your vendor.</td></tr>
+<tr><th>Capacity</th><td>Optional. Most calls you send to this vendor at the same time. Empty = no limit.</td></tr>
+</table></div>
+<p>The vendor is created switched off. Its routing prefixes and rates are added on its own page.</p>
+</li>
+<li>
+<h3>Record a payment (prepaid vendors)</h3>
+<p>On the vendor's page, use <b>Record money paid to this vendor</b>: type the amount you paid and click <b>Record payment</b>.</p>
+<div class="hc-note warn"><strong>Common mistake:</strong> a prepaid vendor with no money recorded. The switch skips it, and calls fail with no route. The Dashboard lists it under <b>Needs attention</b>.</div>
+</li>
+<li>
+<h3>Add a routing prefix</h3>
+<p>Open the vendor's <b>Routing prefixes</b> tab and click <b>Add a routing prefix</b>.</p>
+<div class="hc-tbl"><table class="hc-fields">
+<tr><th>Routing prefix</th><td>The digits your customers put in front of numbers for this route, for example <code>888</code>.</td></tr>
+<tr><th>Rewrite to</th><td>What the vendor receives in its place, for example the vendor's own tech prefix. Empty = sent unchanged.</td></tr>
+<tr><th>Priority</th><td>Higher is tried first. Give a backup vendor on the same route a lower priority.</td></tr>
+<tr><th>Country</th><td>Optional, for example USA.</td></tr>
+</table></div>
+<p>A new routing prefix starts <b>off</b>. You turn it on once it has rates.</p>
+<p>Every vendor needs at least one routing prefix before its first rates. After that, you can also add new routing prefixes straight from <b>Add rate</b> or <b>Upload rates</b> (see the next step).</p>
+</li>
+<li>
+<h3>Add the vendor's rates</h3>
+<p>Open the vendor's <b>Rates</b> tab.</p>
 <ul class="hc-list">
-<li>For a company that <b>sends</b> you calls, tick <b>Customer</b>.</li>
-<li>For a company you <b>send</b> calls to, tick <b>Vendor</b>.</li>
-<li>Make sure <b>Enabled</b> is ticked. A company can be both customer and vendor.</li>
+<li><b>Upload rates</b> sends the vendor's whole rate deck: a CSV file (comma, semicolon or tab; up to 8 MB and 100,000 lines). Choose which column holds the prefix and the rate, check the preview, then click <b>Confirm</b>.</li>
+<li><b>Add rate</b> adds a single prefix and rate, up to 6 decimals, with its billing cycle (for example 1/1, 6/6 or 60/60).</li>
 </ul>
-</li>
-<li>
-<h3>Create a billing account for each company</h3>
-<p>Go to <span class="hc-path">Billing → Accounts</span> and click <b>New</b>. Choose the contractor and give the account a name. A new account always starts at a balance of zero.</p>
+<p>Both ask for the <b>Format</b> of the prefix:</p>
 <div class="hc-tbl"><table class="hc-fields">
-<tr><th>Min balance</th><td>For customers. If the balance falls below this, their calls are blocked. Use 0 for prepaid customers.</td></tr>
-<tr><th>Max balance</th><td>For vendors. Set it higher than the current balance, for example 100. If the balance goes above it, the vendor's routes stop being used.</td></tr>
-<tr><th>Origination capacity</th><td>Optional. Most calls this customer can send at the same time.</td></tr>
-<tr><th>Termination capacity</th><td>Optional. Most calls you can send to this vendor at the same time.</td></tr>
+<tr><th>Full prefix with the routing prefix</th><td>The simplest choice, best for <b>Add rate</b>. Type your routing prefix + the country code. Example: <code>8881</code> (routing prefix <code>888</code> + USA <code>1</code>). It is saved exactly as you type it.</td></tr>
+<tr><th>Prefix as the vendor writes it</th><td>Mostly for uploading the vendor's own rate file. The prefix as the vendor receives it, starting with your routing prefix's <b>Rewrite to</b>; the console puts your routing prefix in its place. Example: routing prefix <code>888</code> has Rewrite to <code>999005</code> (the vendor's tech prefix). The vendor's line <code>9990051</code> (<code>999005</code> + USA <code>1</code>) is saved as <code>8881</code>.</td></tr>
 </table></div>
-<div class="hc-note warn"><strong>Common mistake:</strong> a vendor account with Max balance left at 0. The vendor's routes will not be used and calls fail with no route.</div>
+<p><b>Vendor gave you a tech prefix?</b> Type the prefix as the vendor writes it, tech prefix included, for example <code>9990051</code> (tech prefix <code>999005</code> + USA <code>1</code>). If it fits none of the vendor's routing prefixes, <b>Add rate</b> asks for the routing prefix: type the tech prefix (<code>999005</code>) and press <b>Show the preview</b> again. The new routing prefix is created, sent unchanged and off, together with the rate when you confirm. In <b>Upload rates</b>, type the vendor's tech prefixes in the box <b>New routing prefixes in this file</b>, for example <code>999005 999004</code>.</p>
+<p>Every upload shows a preview of what is new, changed, removed or wrong before anything changes. An upload that is still running can be stopped and undone.</p>
+<div class="hc-note"><strong>From Excel:</strong> format the prefix column as Text before saving the CSV, or leading zeros and long prefixes get damaged.</div>
 </li>
 <li>
-<h3>Add the customer's gateway</h3>
-<p>Go to <span class="hc-path">Equipment → Gateways</span> and click <b>New</b>.</p>
-<div class="hc-tbl"><table class="hc-fields">
-<tr><th>Contractor</th><td>The customer company.</td></tr>
-<tr><th>Enabled</th><td>On.</td></tr>
-<tr><th>Allow origination</th><td>On. This gateway sends calls to you.</td></tr>
-<tr><th>Allow termination</th><td>Off.</td></tr>
-</table></div>
+<h3>Turn the routing prefix on</h3>
+<p>Back on the <b>Routing prefixes</b> tab, click <b>Turn on</b>. The vendor is now used for calls on that routing prefix. Add a second vendor with the same routing prefix and a lower priority to get a backup route: if the first vendor fails a call, the next one is tried.</p>
 </li>
 <li>
-<h3>Add the vendor's gateway</h3>
-<p>Go to <span class="hc-path">Equipment → Gateways</span> and click <b>New</b> again.</p>
-<div class="hc-tbl"><table class="hc-fields">
-<tr><th>Contractor</th><td>The vendor company.</td></tr>
-<tr><th>Enabled</th><td>On.</td></tr>
-<tr><th>Allow origination</th><td>Off.</td></tr>
-<tr><th>Allow termination</th><td>On. You send calls to this gateway.</td></tr>
-<tr><th>Host / Port</th><td>The vendor's SIP IP address and port, as given by your vendor.</td></tr>
-</table></div>
-<p>If your vendor gave you a tech prefix, add it in the gateway's number settings so it is put in front of every number you send.</p>
-</li>
-<li>
-<h3>Exchange IPs with both sides</h3>
-<p>Send your switch's SIP IP address to your customer (they send calls to it) and to your vendor (they need to whitelist it). The customer's IP address is entered in <a href="#routing">Part 3</a>, step 6.</p>
+<h3>Send your IP to the vendor</h3>
+<p>Send your switch's SIP IP address to the vendor, so they can whitelist it.</p>
 </li>
 </ol>
 </div></section>
 
-<!-- PART 3: ROUTING & RATES -->
-<section class="hc-sec" id="routing"><div class="wrap hc">
+<!-- PART 3: CUSTOMERS -->
+<section class="hc-sec" id="customers"><div class="wrap hc"><span id="routing"></span>
 <span class="eyebrow">Part 3</span>
-<h2>Routing &amp; rates</h2>
-<p class="hc-lead">Routing decides which vendor gets each call and what you pay them. Rates decide what you charge your customer. Both match calls by number prefix, such as 1 for USA or 44 for the UK. The longest matching prefix wins.</p>
+<h2>Set up a customer</h2>
+<p class="hc-lead">A customer is a company that sends you calls. You add the customer, give it prices, choose how it connects, add balance and open it for calls.</p>
 
 <ol class="hc-steps">
 <li>
-<h3>Create a routing group</h3>
-<p>Under the <span class="hc-path">Routing</span> menu, open <b>Routing Groups</b> and create one, for example <i>Wholesale routes</i>. A routing group is a folder that holds your routes.</p>
-</li>
-<li>
-<h3>Create a routing plan</h3>
-<p>Go to <span class="hc-path">Routing → Routing Plans</span> and click <b>New</b>. Give it a name, choose the routing group from step 1, and pick a sorting method. <b>LCR</b> sends each call to the cheapest vendor first, then tries the next one if it fails.</p>
-</li>
-<li>
-<h3>Add routes (dialpeers)</h3>
-<p>A dialpeer is one route: “send calls starting with this prefix to this vendor, at this cost.” Go to <span class="hc-path">Routing → Dialpeers</span> and click <b>New</b>.</p>
+<h3>Add the customer</h3>
+<p>Go to <span class="hc-path">Customers → Customer list</span> and click <b>Add a customer</b>.</p>
 <div class="hc-tbl"><table class="hc-fields">
-<tr><th>Prefix</th><td>The numbers this route covers, for example <code>1</code> or <code>44</code>. Enter several prefixes separated by commas to create one dialpeer for each.</td></tr>
-<tr><th>Routing group</th><td>The group from step 1.</td></tr>
-<tr><th>Vendor / Account / Gateway</th><td>The vendor, their account and their gateway from Part 2.</td></tr>
-<tr><th>Initial rate</th><td>Your cost per minute for the first billing interval.</td></tr>
-<tr><th>Next rate</th><td>Your cost per minute after that.</td></tr>
+<tr><th>Customer name</th><td>The company's name.</td></tr>
+<tr><th>Currency</th><td>Fixed once the customer is created.</td></tr>
+<tr><th>Credit limit</th><td>How far below zero the balance may go. 0 = prepaid only.</td></tr>
+<tr><th>Capacities</th><td>Optional. Most calls this customer can send at the same time.</td></tr>
+<tr><th>IPs</th><td>The IP addresses the customer calls from, separated by commas. Each IP can belong to one customer only.</td></tr>
 </table></div>
-<p>Add a dialpeer from a second vendor on the same prefix to get a backup route.</p>
+<p>The customer is created switched off, and its calling access is set up <b>closed</b>: no call can be made until you open it.</p>
 </li>
 <li>
-<h3>Create a rateplan</h3>
-<p>Create a <b>Rate Group</b> first, then go to <span class="hc-path">Routing → Rateplans</span>, click <b>New</b>, name it (for example <i>Standard</i>) and add the rate group. Use different rateplans when different customers pay different prices.</p>
+<h3>Add the customer's prices</h3>
+<p>Open the customer's <b>Prices</b> tab.</p>
+<ul class="hc-list">
+<li><b>Upload prices</b> sends a whole price list as a CSV file, with the same column choice and preview as rate uploads.</li>
+<li><b>Add price</b> adds one price: choose the <b>Routing prefix</b>, optionally an <b>Area prefix</b> (the digits after the routing prefix, for example <code>1</code> for USA; empty = every number behind the routing prefix), the <b>Price per minute</b> (up to 6 decimals) and the billing cycle.</li>
+</ul>
+<p>The preview compares your prices with your vendors' rates and warns you about prices below cost and numbers with no vendor route yet.</p>
 </li>
 <li>
-<h3>Add your selling prices (destinations)</h3>
-<p>Go to <span class="hc-path">Routing → Destinations</span> and click <b>New</b>. Enter the prefix, choose the rate group, and set the <b>Initial rate</b> and <b>Next rate</b> you charge per minute. Celvesta bills to 4 decimal places.</p>
-<div class="hc-note"><strong>Example.</strong> You pay your vendor $0.0120 for the first minute and $0.0100 per minute after. You charge your customer $0.0180 and $0.0150. For a 10-minute call:
-<div class="hc-calc">Customer pays: 0.0180 + 9 × 0.0150 = $0.1530<br>You pay vendor: 0.0120 + 9 × 0.0100 = $0.1020<br>Your profit: $0.0510</div>On 1,000,000 minutes a month, a margin like this is about $5,100 profit.</div>
+<h3>Choose how the customer connects</h3>
+<p>By default a customer connects <b>by IP only</b>. On the customer's page, <b>Set up SIP login</b> lets you choose instead:</p>
+<ul class="hc-list">
+<li><b>SIP login and only these IPs</b>: the customer must send the SIP login and call from its IPs.</li>
+<li><b>SIP login from any IP</b>: the customer may call from anywhere. Anyone who gets the username and password can make calls billed to this customer, so use a prepaid customer or a low credit limit.</li>
+</ul>
+<p>You choose the SIP username. The console makes a strong password and shows it <b>once</b>: write it down and send it to your customer. <b>Reset password</b> makes a new one; <b>Back to IP only</b> removes the SIP login. The calling access must be closed while this changes.</p>
 </li>
 <li>
-<h3>Link everything with Customers Auth</h3>
-<p>Customers Auth is how the switch recognises a customer's call by its IP address. Go to <span class="hc-path">Routing → Customers Auths</span> and click <b>New</b>.</p>
-<div class="hc-tbl"><table class="hc-fields">
-<tr><th>Customer / Account / Gateway</th><td>The customer, their account and their gateway from Part 2.</td></tr>
-<tr><th>Rateplan</th><td>The rateplan from step 4.</td></tr>
-<tr><th>Routing plan</th><td>The routing plan from step 2.</td></tr>
-<tr><th>IP</th><td>The customer's IP address the calls come from.</td></tr>
-</table></div>
-<div class="hc-note warn"><strong>Calls rejected with disconnect code 110?</strong> The switch could not match the call to a customer. Check the IP address in Customers Auth, and that the customer and account are enabled.</div>
+<h3>Add balance</h3>
+<p>On the customer's page, click <b>Add a payment</b>. It opens Advanced settings in a new tab, where you enter the amount. Customers can also top up online themselves (see <a href="#payments">Part 5</a>).</p>
 </li>
 <li>
-<h3>Add balance to the customer</h3>
-<p>Go to <span class="hc-path">Billing → Payments</span>, click <b>New</b>, choose the customer's account and enter the amount. The balance must be above the account's Min balance, or calls are blocked.</p>
+<h3>Open the customer for calls</h3>
+<p>On the customer's page, click <b>Open for calls</b>. A confirmation page shows the credit limit, the line limit and any price warnings. Click <b>I confirm</b>. A customer can be opened once it has prices.</p>
+<p><b>Close for calls</b> refuses new calls from this customer at once. Calls already running are not cut.</p>
 </li>
 <li>
-<h3>Test before going live</h3>
-<p>Go to <span class="hc-path">Routing → Routing Simulation</span>. Enter the customer's IP address, a port (for example 5060), a caller number and a destination number, then click <b>Simulate routing</b>. The result shows which route and price would be used, with a full log underneath. No real call is made.</p>
+<h3>Send the details to your customer</h3>
+<p>Send your customer your switch's SIP address, the routing prefixes to put in front of numbers, and the SIP login if they use one.</p>
+</li>
+<li>
+<h3>Test with a call</h3>
+<p>Make a test call through the customer. If it fails, open <span class="hc-path">Monitoring → Failed calls</span> to see why (see <a href="#reports">Part 4</a>).</p>
 </li>
 </ol>
 </div></section>
 
-<!-- PART 4: REPORTS -->
+<!-- PART 4: MONITORING & REPORTS -->
 <section class="hc-sec" id="reports"><div class="wrap hc">
 <span class="eyebrow">Part 4</span>
-<h2>Reports &amp; CDRs</h2>
-<p class="hc-lead">Every call creates a call detail record (CDR) with its time, numbers, duration, price and result. Use these pages to check quality, solve disputes and bill your customers.</p>
+<h2>Monitoring &amp; reports</h2>
+<p class="hc-lead">Every call creates a call detail record (CDR) with its time, numbers, duration, price and result. Use these pages to watch traffic, find failed calls, check quality and solve disputes.</p>
 
 <div class="hc-cards">
-<div class="hc-card"><h3>Call records</h3><span class="hc-path">CDR → CDR History</span><p>Search calls by date, customer, vendor or number. Open a call to see why it ended.</p></div>
-<div class="hc-card"><h3>Live calls</h3><span class="hc-path">Realtime Data → Active Calls</span><p>See calls in progress right now and compare them with your plan's CC limit.</p></div>
-<div class="hc-card"><h3>Customer traffic</h3><span class="hc-path">Reports → Customer Traffic</span><p>Minutes, revenue, ASR and ACD for each customer over a time range.</p></div>
-<div class="hc-card"><h3>Vendor traffic</h3><span class="hc-path">Reports → Vendor Traffic</span><p>Minutes, cost, ASR and ACD for each vendor. Use it to spot bad routes.</p></div>
-<div class="hc-card"><h3>Export CDRs</h3><span class="hc-path">CDR → CDR Export</span><p>Create a file of call records for a customer or date range to share or reconcile.</p></div>
-<div class="hc-card"><h3>Unknown IPs</h3><span class="hc-path">Reports → Not authenticated attempts</span><p>Calls from IPs that match no customer. Helps find setup mistakes and scanners.</p></div>
+<div class="hc-card"><h3>Live calls</h3><span class="hc-path">Monitoring → Live calls</span><p>Calls in progress right now, with calls per second. Filter by number, and disconnect a single call if needed.</p></div>
+<div class="hc-card"><h3>Failed calls</h3><span class="hc-path">Monitoring → Failed calls</span><p>Search calls that did not connect, see every vendor that was tried and the SIP code your customer got.</p></div>
+<div class="hc-card"><h3>CDR reports</h3><span class="hc-path">Reports → CDR reports</span><p>Calls, ASR, ACD, billed minutes, revenue, cost, profit and margin by customer, vendor or route, for any period.</p></div>
+<div class="hc-card"><h3>Search and export</h3><span class="hc-path">Reports → CDR reports</span><p><b>Search single calls</b> to look up one call. <b>Export CSV</b> to share call records or check a vendor's invoice.</p></div>
 </div>
 
 <h3>What your customers see</h3>
@@ -236,9 +240,9 @@
 
 <h3 class="hc-gap">Reading quality numbers</h3>
 <ul class="hc-list">
-<li><b>ASR</b> going down on one vendor usually means that route is failing. Move traffic to a backup dialpeer.</li>
+<li><b>ASR</b> going down on one vendor usually means that route is failing. The Dashboard shows it under <b>Needs attention</b>. Give a backup vendor a higher priority, or turn the routing prefix off on the failing vendor.</li>
 <li><b>ACD</b> that is very short (a few seconds) can mean poor audio quality or false answers.</li>
-<li>Check the <b>disconnect code</b> on failed calls in CDR History. It tells you whether the call failed at your switch, at the vendor, or because of balance or capacity.</li>
+<li>For a failed call, <b>Failed calls</b> shows whether it failed at your switch, at the vendor, or because of balance or capacity.</li>
 </ul>
 </div></section>
 
@@ -248,8 +252,8 @@
 <h2>Online top-ups &amp; balance alerts</h2>
 <p class="hc-lead">Let your customers top up their balance by card or USDT from their portal, and warn them by email or Telegram before their balance runs out. Payments go straight to <b>your own</b> Stripe and NOWPayments accounts. Celvesta never holds your customers' money.</p>
 
-<h3>Open the Payments admin</h3>
-<p>In the Admin panel go to <span class="hc-path">Billing → Payment Gateway</span>. It opens the Payments admin in a new tab, at <code>https://your-admin-address/payments-admin</code>. Sign in with the Payments admin login from your welcome email, then change the password under <b>Change my password</b>. Every settings change asks for this password again.</p>
+<h3>Where to find it</h3>
+<p>In the console, payment settings are under <span class="hc-path">Settings → Payment gateway</span> and <span class="hc-path">Settings → Balance alerts</span>. Your customers' payments are listed under <span class="hc-path">Customers → Payments</span>. Every settings change asks for your console password again.</p>
 
 <h3 class="hc-gap">A. Card payments with Stripe</h3>
 <ol class="hc-steps">
@@ -259,20 +263,20 @@
 </li>
 <li>
 <h3>Add the webhook in Stripe</h3>
-<p>The webhook is how Stripe tells your switch that a payment went through, so the balance is credited automatically. In the Payments admin, open <b>Gateway settings</b> and copy the <b>Webhook URL</b> shown under Card payments. It looks like <code>https://your-portal-address/topup/stripe/webhook</code>.</p>
+<p>The webhook is how Stripe tells your switch that a payment went through, so the balance is credited automatically. In the console, open <span class="hc-path">Settings → Payment gateway</span> and copy the <b>Webhook URL</b> shown under Card payments. It looks like <code>https://your-portal-address/topup/stripe/webhook</code>.</p>
 <p>In Stripe open <span class="hc-path">Developers → Webhooks</span>, click <b>Add endpoint</b>, paste the URL and select these two events:</p>
 <ul class="hc-list"><li><code>checkout.session.completed</code></li><li><code>checkout.session.expired</code></li></ul>
 <p>Save, then copy the endpoint's <b>Signing secret</b>. It starts with <code>whsec_</code>.</p>
 </li>
 <li>
 <h3>Save the keys in Celvesta</h3>
-<p>In <b>Gateway settings → Card payments</b>, open <b>Change settings</b> and fill in:</p>
+<p>In <b>Payment gateway → Card payments</b>, open <b>Change settings</b> and fill in:</p>
 <div class="hc-tbl"><table class="hc-fields">
 <tr><th>Mode</th><td><b>Test</b> for a trial with test keys, <b>Live</b> for real payments.</td></tr>
 <tr><th>Secret key</th><td>The key from step 1.</td></tr>
 <tr><th>Webhook signing secret</th><td>The <code>whsec_</code> secret from step 2.</td></tr>
 <tr><th>Switch this gateway on</th><td>Tick it.</td></tr>
-<tr><th>Your password</th><td>Your Payments admin password.</td></tr>
+<tr><th>Your password</th><td>Your console password.</td></tr>
 </table></div>
 <p>Click <b>Save</b>.</p>
 </li>
@@ -294,19 +298,19 @@
 </li>
 <li>
 <h3>Set up IPN notifications</h3>
-<p>IPN is how NOWPayments tells your switch that a USDT payment arrived. In the Payments admin, copy the <b>IPN URL</b> shown under USDT payments. It looks like <code>https://your-portal-address/topup/usdt/ipn</code>.</p>
+<p>IPN is how NOWPayments tells your switch that a USDT payment arrived. In <span class="hc-path">Settings → Payment gateway</span>, copy the <b>IPN URL</b> shown under USDT payments. It looks like <code>https://your-portal-address/topup/usdt/ipn</code>.</p>
 <p>In the NOWPayments dashboard, open the <b>Instant payment notifications (IPN)</b> settings, enter that URL as the callback URL, generate an <b>IPN secret key</b> and copy it.</p>
 </li>
 <li>
 <h3>Save the keys in Celvesta</h3>
-<p>In <b>Gateway settings → USDT payments</b>, open <b>Change settings</b> and fill in:</p>
+<p>In <b>Payment gateway → USDT payments</b>, open <b>Change settings</b> and fill in:</p>
 <div class="hc-tbl"><table class="hc-fields">
 <tr><th>Mode</th><td><b>Live</b> for real payments. <b>Sandbox</b> needs keys from a separate NOWPayments sandbox account.</td></tr>
 <tr><th>API key</th><td>The key from step 2.</td></tr>
 <tr><th>IPN secret</th><td>The IPN secret key from step 3.</td></tr>
 <tr><th>USDT networks</th><td>Tick the networks your customers may use. Each one must also be switched on in NOWPayments.</td></tr>
 <tr><th>Switch NOWPayments on</th><td>Tick it.</td></tr>
-<tr><th>Your password</th><td>Your Payments admin password.</td></tr>
+<tr><th>Your password</th><td>Your console password.</td></tr>
 </table></div>
 <p>Click <b>Save NOWPayments</b>, then <b>Test connection</b>. Customers see the USDT option only when it is switched on with both the API key and the IPN secret saved.</p>
 </li>
@@ -326,11 +330,11 @@
 <ol class="hc-steps">
 <li>
 <h3>Set a low-balance threshold for each account</h3>
-<p>Alerts are sent when an account's balance drops below its threshold. In the Admin panel go to <span class="hc-path">Billing → Accounts</span>, open the customer's account and set its <b>balance low threshold</b>, for example <code>50</code>. An account without a threshold never gets alerts. Leave the switch's own balance notification contacts empty, because Celvesta sends the alerts for you.</p>
+<p>Alerts are sent when an account's balance drops below its threshold. In Advanced settings go to <span class="hc-path">Billing → Accounts</span>, open the customer's account and set its <b>balance low threshold</b>, for example <code>50</code>. An account without a threshold never gets alerts. Leave the switch's own balance notification contacts empty, because Celvesta sends the alerts for you.</p>
 </li>
 <li>
 <h3>Connect email and Telegram</h3>
-<p>In the Payments admin open <b>Balance alerts → Change settings</b>:</p>
+<p>In the console open <span class="hc-path">Settings → Balance alerts</span> and click <b>Change settings</b>:</p>
 <div class="hc-tbl"><table class="hc-fields">
 <tr><th>Brand name</th><td>Your company name. It appears in every alert.</td></tr>
 <tr><th>Email sender address</th><td>The address alerts come from, for example <code>alerts@yourcompany.com</code>.</td></tr>
@@ -355,11 +359,68 @@
 
 <h3 class="hc-gap">If something does not work</h3>
 <ul class="hc-list">
-<li><b>Card payment made but balance not credited:</b> check the Stripe webhook URL and that both events are selected. In Gateway settings the webhook should show as verified.</li>
+<li><b>Card payment made but balance not credited:</b> check the Stripe webhook URL and that both events are selected. In Settings → Payment gateway the webhook should show as verified.</li>
 <li><b>USDT not shown to customers:</b> make sure NOWPayments is switched on, both the API key and the IPN secret are saved, and at least one network is ticked here and switched on in NOWPayments.</li>
-<li><b>Live mode refused:</b> live keys are only accepted over a secure (HTTPS) connection to the Payments admin.</li>
+<li><b>Live mode refused:</b> live keys are only accepted over a secure (HTTPS) connection to the console.</li>
 <li><b>No alerts arriving:</b> check the account has a low threshold, the channel is switched on, and the recent alerts list on the Balance alerts page for errors.</li>
 </ul>
+</div></section>
+
+<!-- PART 6: ADVANCED SETTINGS -->
+<section class="hc-sec" id="advanced"><div class="wrap hc">
+<span class="eyebrow">Part 6</span>
+<h2>Advanced settings</h2>
+<p class="hc-lead">Advanced settings is the full switch admin. Click <b>Advanced settings</b> at the bottom of the console menu: it opens in a new tab and has its own login, sent in your welcome email. Nothing is locked away from you. Use the console for daily work, and Advanced settings for the deeper tools below.</p>
+
+<h3>Everyday settings</h3>
+<div class="hc-cards">
+<div class="hc-card"><h3>Customer portal logins</h3><span class="hc-path">System → Customer Portal Logins</span><p>Click <b>New</b>, choose the customer and its accounts, and set the login, password and, optionally, allowed IPs. Send the portal address with the login.</p></div>
+<div class="hc-card"><h3>Low-balance thresholds</h3><span class="hc-path">Billing → Accounts</span><p>Open the customer's account and set its balance low threshold. Alerts are only sent for accounts with a threshold.</p></div>
+<div class="hc-card"><h3>Company name on sign-in pages</h3><span class="hc-path">System → Branding</span><p>The company name shown on the customer portal and Advanced settings sign-in pages.</p></div>
+<div class="hc-card"><h3>Advanced settings users</h3><span class="hc-path">System → Admin Users</span><p>Users and passwords for Advanced settings, separate from the console users.</p></div>
+<div class="hc-card"><h3>Customer payments</h3><span class="hc-path">Billing → Payments</span><p>Where <b>Add a payment</b> on a customer's console page takes you.</p></div>
+<div class="hc-card"><h3>Unknown IPs</h3><span class="hc-path">Reports → Not authenticated attempts</span><p>Calls from IPs that match no customer. Helps find setup mistakes and scanners.</p></div>
+</div>
+
+<h3 class="hc-gap">Advanced tools</h3>
+<div class="hc-cards">
+<div class="hc-card"><h3>SIP traces (pcap)</h3><span class="hc-path">CDR → CDR History</span><p>Capture the SIP signalling and, if needed, the audio packets of calls, and download them as a pcap file for Wireshark. See the steps below.</p></div>
+<div class="hc-card"><h3>Call recording</h3><span class="hc-path">Routing → Customers Auths</span><p>Record the audio of a customer's calls. A step-by-step guide is coming soon.</p></div>
+<div class="hc-card"><h3>Full call details</h3><span class="hc-path">CDR → CDR History</span><p>Every field of every call, including disconnect codes and which side ended the call. Search by Call-ID, number and more.</p></div>
+<div class="hc-card"><h3>Routing simulation</h3><span class="hc-path">Routing → Routing Simulation</span><p>Test how a call would be routed and priced without making a real call. From any call record, <b>Routing Simulation</b> fills in that call's details for you.</p></div>
+<div class="hc-card"><h3>Traffic reports</h3><span class="hc-path">Reports → Customer Traffic / Vendor Traffic</span><p>Minutes, revenue, cost, ASR and ACD per customer or vendor over any time range.</p></div>
+<div class="hc-card"><h3>CDR export</h3><span class="hc-path">CDR → CDR Export</span><p>Export call records with the columns you choose, for any customer, vendor or date range.</p></div>
+</div>
+
+<h3 class="hc-gap">Capture a SIP trace (pcap)</h3>
+<p>Use a trace when a call fails or has audio problems and you need to see exactly what was sent and received.</p>
+<ol class="hc-steps">
+<li>
+<h3>Switch tracing on</h3>
+<p>For calls <b>from a customer</b>: go to <span class="hc-path">Routing → Customers Auths</span>, open the customer's entry and click <b>Edit</b>. For calls <b>to a vendor</b>: go to <span class="hc-path">Equipment → Gateways</span>, open the vendor's gateway and click <b>Edit</b>. Set <b>Dump Level</b> and save:</p>
+<div class="hc-tbl"><table class="hc-fields">
+<tr><th>Capture signaling traffic</th><td>SIP messages only. Enough for most call failures.</td></tr>
+<tr><th>Capture RTP traffic</th><td>Audio packets only.</td></tr>
+<tr><th>Capture all traffic</th><td>SIP and audio. Use it for one-way audio or no-audio problems.</td></tr>
+<tr><th>Capture nothing</th><td>Tracing off.</td></tr>
+</table></div>
+</li>
+<li>
+<h3>Make or wait for a call</h3>
+<p>Only calls made after you switched tracing on are captured.</p>
+</li>
+<li>
+<h3>Download the trace</h3>
+<p>Go to <span class="hc-path">CDR → CDR History</span> and find the call. Traced calls have a link to their pcap file; you can also open the call and use its trace button. Open the file in <b>Wireshark</b> (free).</p>
+</li>
+<li>
+<h3>Switch tracing off</h3>
+<p>Set <b>Dump Level</b> back to <b>Capture nothing</b> when you are done. Tracing uses server resources, so use the lowest level you need and only while you need it.</p>
+</li>
+</ol>
+<div class="hc-note"><strong>Call recording.</strong> Recording a customer's calls is set per customer in <span class="hc-path">Routing → Customers Auths</span> with <b>Enable Audio Recording</b>. A full guide is coming soon; until then, contact Celvesta support before switching it on. Many countries require the callers' consent before a call is recorded, so check the rules where you and your customers operate.</div>
+
+<div class="hc-note warn"><strong>Add customers, vendors and routes in the console.</strong> The console only manages what it created. A customer, vendor or route made in Advanced settings is not shown in the console. In Advanced settings, change only the settings a guide here tells you to, such as Dump Level, and never delete console-made customers, vendors or gateways there.</div>
 </div></section>
 
 <!-- GLOSSARY -->
@@ -373,8 +434,12 @@
 <dt>ACD</dt><dd>Average call duration of answered calls, in minutes.</dd>
 <dt>CDR</dt><dd>Call detail record. One line of data for one call.</dd>
 <dt>Prefix</dt><dd>The first digits of a phone number, used to pick a route and a rate.</dd>
-<dt>Dialpeer</dt><dd>One route to one vendor for one prefix, with your cost.</dd>
-<dt>Destination</dt><dd>One selling price to your customer for one prefix.</dd>
+<dt>Routing prefix</dt><dd>Digits your customer puts in front of a number to choose a route, the same as a VOS3000 tech prefix.</dd>
+<dt>Rewrite to</dt><dd>What the vendor receives in place of the routing prefix, such as the vendor's own tech prefix.</dd>
+<dt>Area prefix</dt><dd>The digits after the routing prefix that a price applies to.</dd>
+<dt>Rate</dt><dd>What a vendor charges you per minute.</dd>
+<dt>Price</dt><dd>What you charge your customer per minute.</dd>
+<dt>Billing cycle</dt><dd>How calls are counted, such as 1/1 (per second) or 60/60 (per minute).</dd>
 <dt>LCR</dt><dd>Least-cost routing. Try the cheapest vendor first.</dd>
 </dl>
 </div></section>

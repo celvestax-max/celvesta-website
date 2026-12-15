@@ -15,7 +15,7 @@ Key facts:
 - [Home](https://celvesta.com/): What Celvesta is, the features of the switch, and how to get started
 - [Plans and pricing](https://celvesta.com/plans): Plan comparison, limits, setup fees and plan FAQ
 - [FAQ](https://celvesta.com/faq): Common questions from carriers, resellers and call centers
-- [Help Center](https://celvesta.com/help-center): Step-by-step setup guides: branding, customers and vendors, routing and rates, CDRs, online top-ups and balance alerts
+- [Help Center](https://celvesta.com/help-center): Step-by-step guides for the Celvesta console: vendors, routing prefixes and rates, customers and prices, live and failed calls, CDR reports, online top-ups, balance alerts and Advanced settings
 - [Articles](https://celvesta.com/articles/): Practical guides for VoIP wholesalers and call centers
 - [Contact and demo](https://celvesta.com/contact): Request a demo login
 - [Softswitch comparison](https://celvesta.com/compare): Celvesta, VOS3000 and Sippy compared, and what to check before choosing a softswitch

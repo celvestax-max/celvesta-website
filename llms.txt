@@ -25,6 +25,7 @@ Key facts:
 
 ## Articles
 
+- [Least-Cost Routing Done Right: Cheap Routes Without Losing Quality](https://celvesta.com/articles/least-cost-routing)
 - [VoIP Fraud: The Limits Every Wholesaler Should Set on Day One](https://celvesta.com/articles/voip-fraud-limits)
 - [How to Test a Softswitch Before You Pay for It](https://celvesta.com/articles/test-a-softswitch)
 - [Concurrent Calls and CPS Explained: How to Size Your Switch](https://celvesta.com/articles/concurrent-calls-cps)

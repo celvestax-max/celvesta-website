@@ -19,8 +19,7 @@ p{margin:0}
 header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
 .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
 .logo{font:800 1.4rem var(--head);letter-spacing:-.03em;text-decoration:none;display:flex;align-items:center;gap:10px}
-.logo i{width:22px;height:22px;border-radius:6px;background:var(--accent);position:relative;display:block}
-.logo i::after{content:"";position:absolute;inset:6px 5px;border-top:3px solid var(--signal);border-bottom:3px solid var(--accent-ink);opacity:.95}
+.logo i{width:30px;height:30px;flex:none;background:url(/assets/icon-192.png) center/contain no-repeat;display:block}
 .nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;font-size:.95rem}
 .nav ul a{text-decoration:none;color:var(--muted)}
 .nav ul a:hover{color:var(--ink)}

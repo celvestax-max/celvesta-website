@@ -425,3 +425,58 @@ main>article.art{background:radial-gradient(ellipse 60% 600px at 95% 0%,rgba(200
 .hero-watch{display:inline-block;margin-top:18px;color:#F3D9A4;font-weight:600;text-decoration:none;border-bottom:1px solid rgba(243,217,164,.45);padding-bottom:2px}
 .hero-watch:hover,.hero-watch:focus-visible{color:#FFF8EC;border-bottom-color:#FFF8EC}
 @media(max-width:640px){.cv-video{padding:44px 0 16px}.cv-video-icon{width:64px;height:64px;margin:-32px 0 0 -32px}.cv-video-icon::after{left:26px;top:20px;border-width:12px 0 12px 20px}}
+
+/* ===== professional polish (Dec 2026): icons, facts strip, footer, 404 ===== */
+h1,h2,h3{text-wrap:balance}
+p,li{text-wrap:pretty}
+h2{line-height:1.14}h3{line-height:1.25}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.ic{display:grid;place-items:center;flex:none;width:42px;height:42px;border-radius:11px;color:var(--accent);background:color-mix(in srgb,var(--signal) 15%,var(--surface));border:1px solid color-mix(in srgb,var(--signal) 34%,var(--line))}
+.ic svg{width:21px;height:21px;display:block}
+/* calmer brown buttons, same colour */
+.btn{background:linear-gradient(180deg,color-mix(in srgb,var(--accent) 93%,#fff),var(--accent));box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 8px 18px -12px rgba(58,37,21,.7)}
+.btn.ghost{background:transparent;box-shadow:none;border-color:color-mix(in srgb,var(--accent) 38%,var(--line))}
+@media(min-width:921px){.hero h1{font-size:clamp(2.2rem,3.5vw,3.15rem);line-height:1.12}}
+/* facts strip */
+.facts{background:var(--surface);border-bottom:1px solid var(--line)}
+.facts ul{list-style:none;margin:0;padding:26px 0;display:grid;grid-template-columns:repeat(4,1fr);gap:20px 28px}
+.facts li{display:flex;align-items:center;gap:13px;color:var(--muted);font-size:.88rem;line-height:1.4}
+.facts b{display:block;font:700 .96rem/1.3 var(--head);color:var(--ink)}
+@media(max-width:1060px){.facts ul{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.facts ul{grid-template-columns:1fr;gap:16px;padding:24px 0}}
+/* icon rows */
+.feat li.has-ic{grid-template-columns:42px 190px 1fr;gap:20px;align-items:center}
+@media(max-width:560px){.feat li.has-ic{grid-template-columns:42px 1fr;gap:4px 16px}.feat li.has-ic p{grid-column:2}}
+.soon li.has-ic{display:grid;grid-template-columns:42px 1fr;gap:4px 16px}
+.soon li.has-ic .ic{display:grid;grid-row:1/3;color:var(--accent)}
+.fc h3{display:flex;align-items:center;gap:12px;background:none;padding-bottom:16px}
+.fc h3 .ic{width:38px;height:38px}
+.steps b i{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font:700 .95rem var(--head)}
+.cv-video{padding-bottom:64px}
+/* plans table ticks */
+.yes{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;margin-right:9px;vertical-align:-5px;background:color-mix(in srgb,var(--ok) 16%,var(--surface));color:#24724A}
+.yes svg{width:13px;height:13px;stroke-width:3}
+.pt td,.pt tbody th{vertical-align:middle}
+/* footer */
+footer.ft{padding:60px 0 28px;background:var(--surface)}
+footer.ft .wrap{display:block}
+.ft-top{display:grid;grid-template-columns:1.9fr repeat(4,1fr);gap:40px 32px}
+.ft .logo{color:var(--ink)}
+.ft-brand p{margin:16px 0 12px;max-width:23em;line-height:1.55}
+.ft-mail{display:inline-block;color:var(--accent);font-weight:600;margin-bottom:20px}
+.ft nav b{display:block;font:700 .92rem var(--head);color:var(--ink);margin-bottom:10px}
+.ft nav a{display:block;padding:5px 0}
+.ft-end{margin-top:44px;padding-top:22px;border-top:1px solid var(--line);font-size:.86rem}
+@media(max-width:980px){.ft-top{grid-template-columns:repeat(4,1fr)}.ft-brand{grid-column:1/-1}}
+@media(max-width:640px){footer.ft{padding-top:44px}.ft-top{grid-template-columns:1fr 1fr}.ft nav a{padding:8px 0}.fsoc{width:40px;height:40px}.monitor figcaption{font-size:.7rem}}
+/* 404 */
+.nf{min-height:62vh;display:grid;align-items:center}
+.nf p{color:var(--muted);margin:18px 0 28px;max-width:34em}
+.hc-path,.hc code{overflow-wrap:anywhere}
+.nf>.wrap{width:100%}
+.yes{display:inline-grid;vertical-align:middle;position:relative;top:-1px}
+.yes-t{vertical-align:middle}
+.cv-video-note{text-wrap:balance}
+#cta p{max-width:44em}
+@media(max-width:640px){.monitor figcaption{font:500 .74rem var(--body);white-space:nowrap}}
+@media(max-width:560px){.hc-path{white-space:normal}}

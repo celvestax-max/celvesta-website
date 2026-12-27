@@ -225,7 +225,43 @@
 </li>
 <li>
 <h3>Test with a call</h3>
-<p>Make a test call through the customer. If it fails, open <span class="hc-path">Monitoring → Failed calls</span> to see why (see <a href="#reports">Part 4</a>).</p>
+<p>Make a test call through the customer. If it fails, open <span class="hc-path">Reports → CDR search</span> to see why (see <a href="#reports">Part 4</a>).</p>
+</li>
+</ol>
+
+<h3 class="hc-gap" id="emails">Send prices and invoices by email</h3>
+<p>Do this once first: connect your mail server under <span class="hc-path">Settings → Balance alerts</span>, and fill in your company details under <span class="hc-path">Settings → Invoice details</span>.</p>
+
+<h3 class="hc-gap">A. Send a customer their prices</h3>
+<ol class="hc-steps">
+<li>
+<h3>Open the customer's prices</h3>
+<p>On the customer's page, open the <b>Prices</b> tab and click <b>Send prices by email</b>. The console makes the price list first. Nothing is sent yet.</p>
+</li>
+<li>
+<h3>Check the list</h3>
+<p>You see how many prices went up, went down, are new or were removed since the last list you sent. Click <b>Open the file</b> to see the Excel file the customer will get. It shows destination, code, price per minute, billing cycle, valid from, the change and the old price. Your vendors' rates are never in it, and a destination name that contains a vendor's name is left empty.</p>
+</li>
+<li>
+<h3>Send a test, then send</h3>
+<p>Check the address (up to 3), the subject and the text. <b>Send a test to me</b> sends the same email to your own address. <b>Send</b> sends it to the customer. The Prices tab keeps a history of what was sent, when and to whom.</p>
+</li>
+</ol>
+<p>Prices go live on the switch as soon as you save or upload them. If you agreed on a notice period with a customer, tell them about the new prices yourself first. Then change the prices in the console on the agreed day and send the list.</p>
+
+<h3 class="hc-gap">B. Make an invoice and send it</h3>
+<ol class="hc-steps">
+<li>
+<h3>Count the calls</h3>
+<p>Go to <span class="hc-path">Customers → Customer invoices</span> and click <b>New invoice</b>. Choose the customer, the period and the type: <b>Invoice</b> if the customer still has to pay, <b>Statement</b> if it was already paid from the balance. Then click <b>Count the calls</b>.</p>
+</li>
+<li>
+<h3>Check it and make it final</h3>
+<p>Click <b>Preview PDF</b> and check the amount. <b>Make it final</b> gives it a number. A final invoice can't be edited. If something is wrong, cancel it and make a new one for the same days.</p>
+</li>
+<li>
+<h3>Send it</h3>
+<p>Click <b>Send by email</b>, check the address and the text, and send. The PDF is attached. An invoice does not change the customer's balance.</p>
 </li>
 </ol>
 </div></section>
@@ -238,7 +274,7 @@
 
 <div class="hc-cards">
 <div class="hc-card"><h3>Live calls</h3><span class="hc-path">Monitoring → Live calls</span><p>Calls in progress right now, with calls per second. Filter by number, and disconnect a single call if needed.</p></div>
-<div class="hc-card"><h3>Failed calls</h3><span class="hc-path">Monitoring → Failed calls</span><p>Search calls that did not connect, see every vendor that was tried and the SIP code your customer got.</p></div>
+<div class="hc-card"><h3>CDR search</h3><span class="hc-path">Reports → CDR search</span><p>Look up any call, or choose <b>Failed calls only</b>. Open a call to see every vendor that was tried and the SIP code your customer got.</p></div>
 <div class="hc-card"><h3>CDR reports</h3><span class="hc-path">Reports → CDR reports</span><p>Calls, ASR, ACD, billed minutes, revenue, cost, profit and margin by customer, vendor or route, for any period.</p></div>
 <div class="hc-card"><h3>Search and export</h3><span class="hc-path">Reports → CDR reports</span><p><b>Search single calls</b> to look up one call. <b>Export CSV</b> to share call records or check a vendor's invoice.</p></div>
 </div>
@@ -250,7 +286,7 @@
 <ul class="hc-list">
 <li><b>ASR</b> going down on one vendor usually means that route is failing. The Dashboard shows it under <b>Needs attention</b>. Give a backup vendor a higher priority, or turn the routing prefix off on the failing vendor.</li>
 <li><b>ACD</b> that is very short (a few seconds) can mean poor audio quality or false answers.</li>
-<li>For a failed call, <b>Failed calls</b> shows whether it failed at your switch, at the vendor, or because of balance or capacity.</li>
+<li>For a failed call, <b>CDR search</b> shows whether it failed at your switch, at the vendor, or because of balance or capacity.</li>
 </ul>
 </div></section>
 
